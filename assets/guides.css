@@ -1,4 +1,4 @@
-/* Mira Makes It guides: one stylesheet, no build step, no external requests.
+/* Honza AI guides: one stylesheet, no build step, no external requests.
    Palette from channel/brand.json (Deep Teal, approved 2026-12-09). */
 @font-face {
   font-family: "Bricolage Grotesque";
@@ -321,7 +321,7 @@ details > :not(summary) { font-size: 0.95rem; }
 
 /* Hub */
 .hub-hero { display: grid; gap: 0.4rem; align-items: end; grid-template-columns: 1fr 104px; }
-.hub-hero .mira { width: 104px; margin-bottom: 0.4rem; }
+.hub-hero .presenter { width: 104px; margin-bottom: 0.4rem; }
 .hub-hero .lede { grid-column: 1 / -1; }
 .guide-list { display: grid; gap: 1rem; margin-top: 1.6rem; }
 .guide { padding: 0; overflow: hidden; }
@@ -337,7 +337,7 @@ details > :not(summary) { font-size: 0.95rem; }
   body { font-size: 18px; }
   .platforms { grid-template-columns: repeat(3, 1fr); }
   .hub-hero { grid-template-columns: 1fr 180px; column-gap: 1.2rem; }
-  .hub-hero .mira { width: 180px; grid-column: 2; grid-row: 1 / span 2; align-self: end; }
+  .hub-hero .presenter { width: 180px; grid-column: 2; grid-row: 1 / span 2; align-self: end; }
   .hub-hero .lede { grid-column: 1; }
   .fixes { grid-template-columns: 1fr 1fr; }
 }
