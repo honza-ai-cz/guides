@@ -140,6 +140,7 @@ code.inline {
   overflow: hidden;
 }
 .result img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.result + h3, .result + p, .steps > li > .result + h3 { margin-top: 1.6rem; }
 .result figcaption { padding: 0.7rem 0.95rem 0.8rem; font-size: 0.92rem; color: var(--muted); }
 /* Claude's answer quoted verbatim as text (sharp on every screen; not a copy of any app UI) */
 .answer { padding: 1rem 1.05rem 0.2rem; font-size: 0.95rem; line-height: 1.5; }
