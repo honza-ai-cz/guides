@@ -29,14 +29,25 @@
   <p class="lede">Nahraješ svůj životopis a Claude ti navrhne dvacet pozic, na které se můžeš hlásit, i mimo tvůj obor. Pak mu dáš inzerát, který tě zaujal, a upraví ti životopis přímo pro něj.</p>
 
   <figure class="result">
-    <img src="img/tabulka.jpg" width="780" height="408" alt="Začátek tabulky od Clauda: pozice, proč ti sedí, co ti může chybět a pět klíčových slov z inzerátů." style="aspect-ratio:auto; object-fit:contain; background:#fff;">
-    <figcaption>Začátek tabulky, kterou Claude vrátil. Životopis i firmy v ukázce jsou smyšlené.</figcaption>
+    <div class="answer">
+      <p>Životopis jsem prošla a tady je 20 pozic seřazených od nejlepší shody. Nahoře jsou role, kde můžete využít praxi skoro beze změny. Dole jsou přechody do jiného oboru, ke kterým budete potřebovat něco doučit nebo ukázat.</p>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>#</th><th>Pozice (CZ / EN)</th><th>Proč vám sedí</th><th>Co může chybět</th><th>5 klíčových slov z inzerátů</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Office manažer/ka / Office Manager</td><td>Šest let děláte přesně tuhle práci pro firmu se 45 lidmi.</td><td>Nic zásadního. Ve větších firmách případně vedení rozpočtu kanceláře.</td><td>chod kanceláře, správa smluv, dodavatelé, organizace akcí, MS Office</td></tr>
+            <tr><td>2</td><td>Fakturant/ka / Billing Specialist</td><td>Měsíčně zpracujete asi 300 faktur a ovládáte Pohodu.</td><td>Vystavování faktur ve větším objemu, případně jiný systém (SAP, Helios).</td><td>fakturace, Pohoda, párování plateb, přesnost, Excel</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <figcaption>Začátek tabulky, kterou Claude vrátil, doslovně. Životopis i firmy v ukázce jsou smyšlené.</figcaption>
   </figure>
 
   <h2>Co potřebuješ</h2>
   <ul class="needs">
     <li><span class="what">Účet na claude.ai</span><span class="cost plain">web</span></li>
-    <li><span class="what">Svůj životopis</span><span class="cost plain">PDF nebo Word</span></li>
+    <li><span class="what">Svůj životopis</span><span class="cost plain">PDF nebo Word (.docx)</span></li>
     <li><span class="what">Text inzerátu, který tě zaujal</span><span class="cost plain">až u druhého kroku</span></li>
   </ul>
 
@@ -83,13 +94,35 @@ nic si nevymýšlej. Na konci vypiš, co jsi změnil a které požadavky z inzer
         <button type="button" data-copy="p2">Kopírovat</button>
       </div>
       <figure class="result">
-        <img src="img/zmeny.jpg" width="780" height="1064" alt="Odpověď Clauda: co změnil, co záměrně nepřidal a které požadavky z inzerátu životopis nesplňuje." style="aspect-ratio:auto; object-fit:contain; background:#fff;">
+        <div class="answer">
+          <h4>Co jsem změnila</h4>
+          <ul>
+            <li><strong>Podnadpis:</strong> místo „6 let praxe v logistice“ je teď „objednávky, dodavatelé a kontrola faktur“. Na první pohled tak vidíte, co inzerát hledá.</li>
+            <li><strong>Shrnutí:</strong> začíná objednávkami, vyjednáváním s dodavateli a úsporou 12 %. Pak následuje kontrola 300 faktur měsíčně a reporty v Excelu. Doplnila jsem i angličtinu B2 a tři roky v obchodním oddělení, obojí je ve vašem CV.</li>
+            <li><strong>Pořadí bodů u RychloTrans:</strong> nahoru jsem dala objednávky a vyjednávání, pak kontrolu faktur a smlouvy s dodavateli. Nástupy zaměstnanců a firemní akce jsou až na konci.</li>
+            <li><strong>Formulace:</strong> „úspora 12 %“ je teď „úspora nákladů 12 %“. U párování jsem doplnila, že jde o platby v Pohodě, což uvádíte v dovednostech. Vedení kanceláře jsem spojila se správou smluv s dodavateli.</li>
+            <li><strong>Dovednosti:</strong> u Excelu je teď konkrétně, co umíte (kontingenční tabulky, SVYHLEDAT, měsíční reporting). Přidala jsem CRM a řádek „vyjednávání s dodavateli, komunikace se zákazníky i dodavateli“. Obojí máte podložené v praxi.</li>
+          </ul>
+          <h4>Co jsem záměrně nepřidala, i když to inzerát chce</h4>
+          <ul>
+            <li><strong>Sledování termínů dodání:</strong> v CV o tom nic není. Pokud to u objednávek děláte, doplňte to sama.</li>
+            <li><strong>Správa dodavatelské databáze:</strong> máte správu smluv s dodavateli a zákaznické databáze v CRM. Databázi dodavatelů ale v CV nemáte.</li>
+            <li><strong>Reporting nákupu:</strong> reporty jste dělala pro prodej, proto píšu obecně „reporting v Excelu“.</li>
+          </ul>
+          <h4>Které požadavky nesplňujete nebo jen částečně</h4>
+          <ul>
+            <li><strong>Znalost ERP (výhodou):</strong> Pohoda je ekonomický a účetní systém, ne ERP v pravém smyslu. To je největší mezera. Nejde ale o podmínku. Na pohovoru zmiňte, že jste se Pohodu a CRM naučila rychle.</li>
+            <li><strong>Praxe v nákupu:</strong> nakupujete provozní materiál, ne výrobní. Chybí vám zkušenost z výroby a s dodavateli komponent. Požadavek „2+ roky v administrativě nebo nákupu“ ale splňujete s rezervou, máte jich 9.</li>
+            <li><strong>Vyjednávání cen:</strong> máte jeden silný konkrétní příklad (úspora 12 %), ne pravidelné vyjednávání cen. Na pohovoru je dobré ho rozvést.</li>
+          </ul>
+          <p>Všechno ostatní splňujete: střední školu, pokročilý Excel, angličtinu B2 (chtějí B1+) i komunikační dovednosti.</p>
+        </div>
         <figcaption>Odpověď na druhý prompt: co se změnilo, co Claude záměrně nepřidal a které požadavky nesplňuješ. Příklad je ze smyšleného životopisu a smyšleného inzerátu.</figcaption>
       </figure>
       <h3>Co dostaneš</h3>
       <p>Upravený životopis pro ten konkrétní inzerát, v naší zkoušce jako hotové PDF ve stejném vzhledu jako originál. Na konci přehled změn a poctivý seznam požadavků, které nesplňuješ. U každého si můžeš připravit, co na pohovoru rozvést.</p>
       <figure class="result">
-        <img src="img/cv.jpg" width="1000" height="905" alt="Upravený životopis jako PDF: nový podnadpis a shrnutí začínající objednávkami a dodavateli." style="aspect-ratio:auto; object-fit:contain; background:#fff;">
+        <img class="page" src="img/cv.jpg" width="1600" height="1448" alt="Upravený životopis jako PDF: nový podnadpis a shrnutí začínající objednávkami a dodavateli.">
         <figcaption>Upravený životopis z naší zkoušky. Kontaktní údaje jsme zakryli.</figcaption>
       </figure>
     </li>
@@ -113,7 +146,7 @@ nic si nevymýšlej. Na konci vypiš, co jsi změnil a které požadavky z inzer
   <div class="wrap">
     <p class="indep">Honza AI je nezávislý projekt a není nijak spojený s firmami ani autory nástrojů, o kterých návody jsou.</p>
     <p>Honza je kreslený avatar autora. Návody jsou zdarma, bez e-mailu a bez sledování.</p>
-    <p>Naposledy aktualizováno: 18. 12. 2026</p>
+    <p>Naposledy aktualizováno: 19. 12. 2026</p>
   </div>
 </footer>
 

@@ -141,6 +141,18 @@ code.inline {
 }
 .result img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .result figcaption { padding: 0.7rem 0.95rem 0.8rem; font-size: 0.92rem; color: var(--muted); }
+/* Claude's answer quoted verbatim as text (sharp on every screen; not a copy of any app UI) */
+.answer { padding: 1rem 1.05rem 0.2rem; font-size: 0.95rem; line-height: 1.5; }
+.answer > p { margin: 0 0 0.8rem; }
+.answer h4 { margin: 1rem 0 0.4rem; font: 650 1rem/1.35 var(--body); }
+.answer h4:first-child { margin-top: 0; }
+.answer ul { margin: 0 0 0.6rem; padding-left: 1.2rem; }
+.answer li { margin: 0.25rem 0; }
+.answer .scroll { overflow-x: auto; margin: 0 -1.05rem 0.8rem; padding: 0 1.05rem; }
+.answer table { border-collapse: collapse; min-width: 560px; width: 100%; font-size: 0.9rem; }
+.answer th, .answer td { text-align: left; vertical-align: top; padding: 0.5rem 0.6rem 0.5rem 0; border-bottom: 1px solid var(--line); }
+.answer th { font-weight: 650; }
+.result img.page { aspect-ratio: auto; object-fit: contain; background: #fff; }
 .credit { display: block; margin-top: 0.15rem; font-weight: 600; color: var(--ink); }
 
 /* Cards */
@@ -326,6 +338,7 @@ details > :not(summary) { font-size: 0.95rem; }
 .guide-list { display: grid; gap: 1rem; margin-top: 1.6rem; }
 .guide { padding: 0; overflow: hidden; }
 .guide img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); }
+.guide img.thumb { aspect-ratio: 3 / 4; object-fit: cover; background: var(--ink); }
 .guide .body { padding: 0.95rem 1.05rem 1.1rem; }
 .guide .tag { font-size: 0.82rem; font-weight: 650; color: var(--acc-deep); }
 .guide h2 { margin: 0.25rem 0 0.4rem; font-size: 1.4rem; }
@@ -334,6 +347,8 @@ details > :not(summary) { font-size: 0.95rem; }
 .guide .meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 0.8rem; }
 
 @media (min-width: 640px) {
+  .guide:has(img.thumb) { display: grid; grid-template-columns: 220px 1fr; }
+  .guide img.thumb { height: 100%; max-height: none; border-bottom: 0; border-right: 1px solid var(--line); }
   body { font-size: 18px; }
   .platforms { grid-template-columns: repeat(3, 1fr); }
   .hub-hero { grid-template-columns: 1fr 180px; column-gap: 1.2rem; }
