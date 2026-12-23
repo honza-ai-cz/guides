@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inzerát: z fotky hotový inzerát na Bazoš, Vinted i Marketplace · Honza AI</title>
+<meta name="description" content="Český skill pro Clauda zdarma: z fotek věci napíše inzerát pro Bazoš, Vinted a Facebook Marketplace, najde cenu podle podobných nabídek, odpoví kupcům a pozná podvodnou zprávu.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://honza-ai-cz.github.io/guides/inzerat/img/cover.jpg">
+<meta property="og:title" content="Inzerát: z fotky hotový inzerát na Bazoš, Vinted i Marketplace">
+<meta property="og:description" content="Český skill zdarma. Pošli Claudovi fotky věci a dostaneš inzerát s cenou v Kč.">
+<meta name="theme-color" content="#08776f">
+<link rel="icon" href="../assets/honza-avatar.jpg">
+<link rel="preload" href="../assets/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/guides.css?v=20261219b">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/honza-avatar.jpg" alt="" width="36" height="36"><span>Honza <span class="it">AI</span></span></a>
+    <a class="top-link" href="../">Všechny návody</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <span class="eyebrow">Skill zdarma · asi 3 minuty</span>
+  <h1>Inzerát: z fotky hotový inzerát na Bazoš, Vinted i Marketplace</h1>
+  <p class="lede">Máš doma věc, kterou nechceš, třeba dárek, který ti nesedí? Pošli Claudovi fotky a se skillem Inzerát dostaneš texty pro Bazoš, Vinted a Facebook Marketplace, cenu v korunách podle podobných nabídek a radu, jak seřadit fotky. Když ti pak napíše kupec, pomůže s odpovědí a pozná podvodnou zprávu.</p>
+
+  <figure class="result">
+    <img class="page" src="img/svetr.jpg" alt="Tmavě zelený pletený svetr s copánkovým vzorem položený na dřevěné podlaze, s prázdnou papírovou visačkou" width="600" height="800">
+    <div class="answer">
+      <h4>Moje zpráva</h4>
+      <p>(se třemi fotkami svetru) Chci to prodat, napiš mi inzerát.</p>
+      <h4>Bazoš: co napsal Claude se skillem</h4>
+      <p><strong>Nadpis:</strong> Copánkový svetr 100% merino, vel. M, tmavě zelený [nenošený]<br><strong>Cena:</strong> 550 Kč</p>
+      <p>Tmavě zelený pletený svetr s copánkovým vzorem ze 100% merino vlny, velikost M. Má kulatý výstřih a žebrované lemy. Stav: [nenošený, bez vad]. […]</p>
+      <h4>Cena</h4>
+      <p>Našel jsem čtyři přibližně srovnatelné nabídky. […] Jsou to nabídkové ceny, ne ceny, za které se svetry prodaly. 550 Kč sedí na nenošený kus. Jen pro tebe: pod 450 Kč bych nešel.</p>
+      <h4>Fotky</h4>
+      <p>Dej první celý svetr, druhý štítek. Z první fotky ořízni dole stín. Fotku s vánočním papírem bych vynechal. Pokud je to dárek, dárce by ho mohl poznat.</p>
+    </div>
+    <figcaption>Skutečný výsledek z claude.ai, 23. 12. 2026, doslovně a zkráceně. V hranatých závorkách je, co z fotek nejde ověřit; na to se Claude na konci zeptal. Ve stejné odpovědi napsal i texty pro Vinted a Facebook Marketplace.</figcaption>
+  </figure>
+
+  <h2>Stáhni si skill</h2>
+  <div class="card repo">
+    <div class="repo-head"><span class="repo-name">inzerat.zip</span><span class="repo-path">verze 1.0.1</span></div>
+    <ul class="facts">
+      <li><span class="k">Co to je</span><span class="v">Pokyny pro Clauda v češtině, žádný program</span></li>
+      <li><span class="k">Velikost</span><span class="v">9 kB</span></li>
+      <li><span class="k">Licence</span><span class="v">MIT (zdarma, i pro firmu)</span></li>
+      <li><span class="k">Funguje na</span><span class="v">claude.ai a Claude Code</span></li>
+    </ul>
+    <div class="btn-row"><a class="btn" href="inzerat.zip" download>Stáhnout inzerat.zip</a></div>
+  </div>
+  <p class="note">Uvnitř jsou čtyři soubory: SKILL.md, pravidla Bazoše, Vinted a Marketplace (co se kam smí a jak vypadá formulář), vzory odpovědí kupcům se znaky podvodu a licence. Můžeš si je otevřít a přečíst.</p>
+
+  <h2>Co potřebuješ</h2>
+  <ul class="needs">
+    <li><span class="what">Účet na claude.ai</span><span class="cost plain">i bezplatný</span><span class="detail">Se zapnutým vyhledáváním na webu, kvůli ceně.</span></li>
+    <li><span class="what">Prohlížeč na počítači</span><span class="cost plain">na nahrání skillu</span></li>
+    <li><span class="what">Dvě až pět fotek věci</span><span class="cost plain">z mobilu</span></li>
+  </ul>
+
+  <h2>Postup</h2>
+  <ol class="steps">
+
+    <li>
+      <h3>Stáhni ZIP</h3>
+      <p>Tlačítkem výše. Pro webového Clauda ho nerozbaluj, Claude chce soubor <span class="ui">inzerat.zip</span> tak, jak je.</p>
+    </li>
+
+    <li>
+      <h3>Nahraj skill do webového Clauda (claude.ai)</h3>
+      <p>Nejdřív zapni práci se soubory: <span class="ui">Settings</span> → <span class="ui">Capabilities</span> → <span class="ui">Code execution and file creation</span>. V novějším rozhraní se volba jmenuje <span class="ui">Create and edit files</span>. Bez ní skill nejde nahrát.</p>
+      <p>Pak v levém panelu klikni na <span class="ui">Plugins</span>, dál <span class="ui">Add</span> → <span class="ui">Upload plugin</span> a vyber <span class="ui">inzerat.zip</span>. Skill se objeví pod jménem <span class="ui">inzerat</span>.</p>
+      <p class="note">Pokud v panelu místo Plugins vidíš <span class="ui">Customize</span>: <span class="ui">Customize</span> → <span class="ui">Skills</span> → <span class="ui">+</span> → <span class="ui">Create skill</span> → <span class="ui">Upload a skill</span>.</p>
+    </li>
+
+    <li>
+      <h3>Nebo ho dej do Claude Code</h3>
+      <p>Rozbal ZIP tak, aby vznikla cesta <span class="ui">.claude/skills/inzerat/SKILL.md</span> ve tvém domovském adresáři:</p>
+      <ul>
+        <li>Windows: <span class="ui">C:\Users\tvoje-jméno\.claude\skills\inzerat\</span></li>
+        <li>Mac a Linux: <span class="ui">~/.claude/skills/inzerat/</span></li>
+      </ul>
+    </li>
+
+    <li>
+      <h3>Pošli fotky a napiš, že to chceš prodat</h3>
+      <p>Přilož do chatu fotky věci a napiš obyčejnou větu:</p>
+      <div class="copy">
+        <span class="label">Zpráva pro Clauda</span>
+        <pre id="p1">Chci to prodat, napiš mi inzerát.</pre>
+        <button type="button" data-copy="p1">Kopírovat</button>
+      </div>
+      <h3>Co dostaneš</h3>
+      <p>Hotové texty pro každou platformu, kam věc smí: nadpis, kategorii, stav, popis a cenu. Pod nimi, z kolika podobných nabídek cena vychází (s odkazy), nejnižší cenu jen pro tebe a radu k fotkám. Claude si nic nevymýšlí: co není vidět na fotce, nechá k doplnění a na konci se na to zeptá (stav, střih, poštovné nebo osobní předání). Odpovíš mu a texty doplní.</p>
+      <p class="note">Inzerát vkládáš sám. Skill nic nikam neposílá a nikde se za tebe nepřihlašuje. Ceny na bazarech jsou nabídkové, ne prodejní, a Claude to tak i říká.</p>
+    </li>
+
+    <li>
+      <h3>Když ti napíše kupec</h3>
+      <p>Vlož jeho zprávu do stejného chatu a zeptej se, co odepsat. Na nabídku „Dal byste to za 450 i s poštovným?“ Claude navrhl slušné odmítnutí s protinabídkou 500 Kč plus poštovné a nejnižší cenu kupci neprozradil.</p>
+      <div class="copy">
+        <span class="label">Zpráva pro Clauda</span>
+        <pre id="p2">Kupec mi napsal: „[sem vlož jeho zprávu]“ Co mu mám odepsat?</pre>
+        <button type="button" data-copy="p2">Kopírovat</button>
+      </div>
+    </li>
+
+    <li>
+      <h3>Než klikneš na odkaz od kupce</h3>
+      <p>Nejčastější podvod na bazarech: „kupec“ chce věc bez otázek, přesune se na WhatsApp a pošle odkaz, kde máš „potvrdit platbu“ nebo vyplnit údaje pro kurýra. Vlož Claudovi zprávu a zeptej se, jestli je v pořádku. Na falešný odkaz „dpd-cz.prevzeti-platby.com“ odpověděl:</p>
+      <div class="answer">
+        <p>Ne, tohle je podvod. Na odkaz neklikej a nic tam nevyplňuj.</p>
+        <p><strong>Adresa nepatří DPD.</strong> Rozhoduje část těsně před koncovkou, tady prevzeti-platby.com. To „dpd-cz“ na začátku si tam může dát kdokoli. <strong>Příchozí platba se nikde nepotvrzuje.</strong> Peníze ti prostě přijdou na účet.</p>
+      </div>
+      <p>K přijetí peněz stačí číslo účtu. Kartu, přihlášení do banky ani kód z SMS k tomu nikdy nepotřebuješ.</p>
+    </li>
+
+  </ol>
+
+  <h2>Odkud to je</h2>
+  <p>Inzerát je česká verze anglického skillu marketplace-skill s licencí MIT, který píše inzeráty pro americký Facebook Marketplace a eBay. Pokyny jsem napsal znovu pro české bazary: pravidla Bazoše, Vinted a Marketplace, ceny v korunách z českých nabídek, české vzory odpovědí a podvody, které se objevují u nás.</p>
+  <div class="card repo">
+    <div class="repo-head"><span class="repo-name">marketplace-skill</span><span class="repo-path">maverickmaltin/marketplace-skill</span></div>
+    <ul class="facts">
+      <li><span class="k">Autor</span><span class="v">Maverick Maltin</span></li>
+      <li><span class="k">Licence</span><span class="v">MIT</span></li>
+    </ul>
+    <div class="btn-row"><a class="btn ghost" href="https://github.com/maverickmaltin/marketplace-skill" rel="noopener">Na GitHubu</a></div>
+  </div>
+  <ul class="sources">
+    <li>Vyzkoušel jsem 23. 12. 2026 na claude.ai: inzerát z fotek, odpověď kupci a kontrolu podvodné zprávy.</li>
+    <li><a href="https://www.bazos.cz/podminky.php" rel="noopener">Podmínky Bazoše</a> a <a href="https://www.bazos.cz/napoveda.php" rel="noopener">nápověda</a> <span class="d">(23. 12. 2026)</span></li>
+    <li><a href="https://www.vinted.cz/help/4/375-vystavovani-krok-za-krokem" rel="noopener">Vinted: vystavování krok za krokem</a>, <a href="https://www.vinted.cz/help/4/52-co-muzes-na-vinted-prodavat" rel="noopener">co můžeš prodávat</a>, <a href="https://www.vinted.cz/help/5/342-poplatek-vinted" rel="noopener">poplatek Vinted</a></li>
+    <li><a href="https://www.facebook.com/policies_center/commerce" rel="noopener">Obchodní zásady Meta</a></li>
+    <li><a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude" rel="noopener">Jak používat skills v Claudovi</a> <span class="d">(nápověda Claude)</span></li>
+  </ul>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="indep">Honza AI je nezávislý projekt a není nijak spojený s firmami ani autory nástrojů a služeb, o kterých návody jsou.</p>
+    <p>Honza je kreslený avatar autora. Návody jsou zdarma, bez e-mailu a bez sledování.</p>
+    <p>Naposledy aktualizováno: 23. 12. 2026</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function (ok, fail) {
+      var t = document.createElement("textarea");
+      t.value = text; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0";
+      document.body.appendChild(t); t.select();
+      try { document.execCommand("copy") ? ok() : fail(); } catch (e) { fail(e); }
+      document.body.removeChild(t);
+    });
+  }
+  document.querySelectorAll("button[data-copy]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var el = document.getElementById(b.getAttribute("data-copy"));
+      var old = b.textContent;
+      copyText(el.textContent).then(function () { b.textContent = "Zkopírováno"; }, function () { b.textContent = "Označ a zkopíruj ručně"; });
+      setTimeout(function () { b.textContent = old; }, 1800);
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
