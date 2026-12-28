@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prezentace z poznámek: napíšeš pět řádků a Claude ti udělá snímky · Honza AI</title>
+<meta name="description" content="Napíšeš Claudovi pár bodů, jak je máš v hlavě, a dostaneš hotovou prezentaci: jeden bod na snímek, čísla v grafech, poznámky pro řečníka. Pustíš ji rovnou v Claudovi nebo stáhneš do PowerPointu. Zadání ke zkopírování.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://honza-ai-cz.github.io/guides/prezentace/img/cover.jpg">
+<meta property="og:title" content="Prezentace z pěti řádků poznámek">
+<meta property="og:description" content="Pár bodů do Clauda, hotová prezentace zpátky. Zadání ke zkopírování a postup.">
+<meta name="theme-color" content="#08776f">
+<link rel="icon" href="../assets/honza-avatar.jpg">
+<link rel="preload" href="../assets/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/guides.css?v=20261219b">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/honza-avatar.jpg" alt="" width="36" height="36"><span>Honza <span class="it">AI</span></span></a>
+    <a class="top-link" href="../">Všechny návody</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <span class="eyebrow">Návod zdarma · asi 3 minuty</span>
+  <h1>Prezentace z poznámek: napíšeš pět řádků a Claude ti udělá snímky</h1>
+  <p class="lede">Na poradu, pro klienta nebo do školy. Napíšeš Claudovi body tak, jak je máš v hlavě, a za chvíli máš prezentaci, kterou pustíš rovnou z chatu. Funguje to na všech tarifech, i na tom zdarma.</p>
+
+  <h2>Zadání ke zkopírování</h2>
+  <p>První řádek řekne, k čemu prezentace je. Pod něj napiš svoje body, klidně zkratkovitě.</p>
+  <div class="copy">
+    <span class="label">Zpráva pro Clauda</span>
+    <pre id="p1">Udělej mi z poznámek prezentaci na [poradu / schůzku s klientem / hodinu]:
+- [první bod]
+- [druhý bod]
+- [třetí bod]
+- [čtvrtý bod]
+- [pátý bod]</pre>
+    <button type="button" data-copy="p1">Kopírovat</button>
+  </div>
+
+  <p>Takhle přesně vypadalo moje zadání pro smyšlenou pekárnu:</p>
+  <div class="copy">
+    <span class="label">Moje zadání</span>
+    <pre id="p2">Udělej mi z poznámek prezentaci na pondělní poradu v pekárně:
+- tržby 2026: +18 % proti loňsku
+- nejvíc šel kváskový chleba, 12 000 kusů
+- od září e-shop, 340 objednávek
+- problém: ráno dlouhé fronty
+- plán 2027: druhá pec a rozvoz</pre>
+    <button type="button" data-copy="p2">Kopírovat</button>
+  </div>
+
+  <h2>Co jsem dostal zpátky</h2>
+  <p>Šest snímků, na každém jedna věc. Čísla přesně podle poznámek.</p>
+  <div class="answer">
+    <table>
+      <thead><tr><th>Snímek</th><th>Co na něm je</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Snímek">1</td><td data-label="Co na něm je">Rok 2026 a plán na rok 2027, Pondělní porada v pekárně</td></tr>
+        <tr><td data-label="Snímek">2</td><td data-label="Co na něm je">Tržby za rok 2026: +18 % proti loňsku, sloupcový graf 2025 a 2026</td></tr>
+        <tr><td data-label="Snímek">3</td><td data-label="Co na něm je">Nejvíc šel kváskový chleba: 12 000 prodaných kusů, nakreslené jako 12 bochníků</td></tr>
+        <tr><td data-label="Snímek">4</td><td data-label="Co na něm je">Od září máme e-shop: 340 objednávek od spuštění, měsíce září až prosinec zvýrazněné</td></tr>
+        <tr><td data-label="Snímek">5</td><td data-label="Co na něm je">Ráno se u nás tvoří dlouhé fronty. K probrání: kdy je fronta nejdelší a co ji zdržuje?</td></tr>
+        <tr><td data-label="Snímek">6</td><td data-label="Co na něm je">Plán na rok 2027: Druhá pec a Rozvoz, u obou otázky k probrání</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">Otázky k probrání přidal Claude sám, protože o frontách a plánu v poznámkách nebyly podrobnosti. Když je nechceš, napiš mu „smaž otázky k probrání“.</p>
+
+  <h2>Postup</h2>
+  <ol class="steps">
+    <li>
+      <h3>Otevři nový chat na claude.ai</h3>
+      <p>Vlož zadání a pošli ho. Nemusíš nic vybírat, stačí napsat, že chceš prezentaci. Pokud v poli pro zprávu máš nabídku <span class="ui">Output</span>, můžeš v ní zvolit šablonu <span class="ui">Slides</span>.</p>
+    </li>
+    <li>
+      <h3>Počkej na snímky</h3>
+      <p>Vedle chatu se otevře okno <span class="ui">Claude Slides</span> a snímky v něm přibývají jeden po druhém. Mně to trvalo něco přes minutu.</p>
+    </li>
+    <li>
+      <h3>Uprav, co chceš</h3>
+      <p>Text přepíšeš přímo ve snímku. Co chceš změnit jinak, napiš Claudovi do chatu. Poznámky pro řečníka zapneš v <span class="ui">View</span> → <span class="ui">Speaker notes</span>.</p>
+    </li>
+    <li>
+      <h3>Pusť ji nebo stáhni</h3>
+      <p>Tlačítko ▷ (<span class="ui">Present</span>) nahoře spustí prezentaci, šipkami listuješ. Soubor získáš přes <span class="ui">Share</span> → <span class="ui">Export</span>: PDF, PowerPoint, nebo rovnou do Google Slides.</p>
+    </li>
+  </ol>
+  <p class="note">Když se okno se snímky neotevře, zapni v Claudovi <span class="ui">Settings</span> → <span class="ui">Capabilities</span> → <span class="ui">Cloud code execution and file creation</span>.</p>
+
+  <h2>Odkud to je</h2>
+  <ul class="sources">
+    <li>Vyzkoušel jsem 28. 12. 2026 v novém chatu na claude.ai, zadání výše, první výsledek. Pekárna je smyšlená.</li>
+    <li>Šablona Slides je podle nápovědy Anthropicu dostupná na všech tarifech včetně Free: <a href="https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them" rel="noopener">What are artifacts and how do I use them?</a> (staženo 28. 12. 2026).</li>
+    <!-- REEL: po zveřejnění doplnit <li><a href="https://www.instagram.com/reel/…/" rel="noopener">Podívej se na Reel</a></li> -->
+  </ul>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="indep">Honza AI je nezávislý projekt a není nijak spojený s firmami ani autory nástrojů, o kterých návody jsou.</p>
+    <p>Honza je kreslený avatar autora. Návody jsou zdarma, bez e-mailu a bez sledování.</p>
+    <p>Naposledy aktualizováno: 28. 12. 2026</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function (ok, fail) {
+      var t = document.createElement("textarea");
+      t.value = text; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0";
+      document.body.appendChild(t); t.select();
+      try { document.execCommand("copy") ? ok() : fail(); } catch (e) { fail(e); }
+      document.body.removeChild(t);
+    });
+  }
+  document.querySelectorAll("button[data-copy]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var el = document.getElementById(b.getAttribute("data-copy"));
+      var old = b.textContent;
+      copyText(el.textContent).then(function () { b.textContent = "Zkopírováno"; }, function () { b.textContent = "Označ a zkopíruj ručně"; });
+      setTimeout(function () { b.textContent = old; }, 1800);
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

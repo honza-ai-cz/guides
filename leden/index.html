@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sledovač návyků na leden: jedna zpráva Claudovi a máš ho v telefonu · Honza AI</title>
+<meta name="description" content="Napíšeš Claudovi, co chceš v lednu dělat, a dostaneš vlastní sledovač návyků: zaškrtávání po dnech, série dní v řadě, procento za měsíc a celý leden na jednu stránku A4. Zadání ke zkopírování.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://honza-ai-cz.github.io/guides/leden/img/cover.jpg">
+<meta property="og:title" content="Sledovač návyků na leden z jedné zprávy">
+<meta property="og:description" content="Jedna zpráva Claudovi, vlastní sledovač návyků zpátky. Zadání ke zkopírování a postup.">
+<meta name="theme-color" content="#08776f">
+<link rel="icon" href="../assets/honza-avatar.jpg">
+<link rel="preload" href="../assets/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/guides.css?v=20261219b">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/honza-avatar.jpg" alt="" width="36" height="36"><span>Honza <span class="it">AI</span></span></a>
+    <a class="top-link" href="../">Všechny návody</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <span class="eyebrow">Návod zdarma · asi 3 minuty</span>
+  <h1>Sledovač návyků na leden: jedna zpráva Claudovi a máš ho v telefonu</h1>
+  <p class="lede">Napíšeš, co chceš v lednu dělat. Za pár minut máš vlastní sledovač: každý den odklepneš, co jsi splnil, a vidíš, kolik dní držíš v řadě a kolik procent měsíce máš za sebou. Když chceš papír, vytiskneš si celý leden na jednu stránku.</p>
+
+  <h2>Zadání ke zkopírování</h2>
+  <p>Do hranatých závorek napiš svoje návyky. Tři až pět je tak akorát.</p>
+  <div class="copy">
+    <span class="label">Zpráva pro Clauda</span>
+    <pre id="p1">Udělej mi sledovač návyků na leden 2027, ať se pohodlně používá na mobilu. Moje návyky: [první návyk], [druhý návyk], [třetí návyk]. Pro každý den zaškrtávání, u každého návyku série dní v řadě a procento splnění za celý měsíc. Zaškrtnutí ukládej v prohlížeči (localStorage), aby zůstala i po zavření. Přidej tlačítko, které vytiskne celý leden na jednu stránku A4.</pre>
+    <button type="button" data-copy="p1">Kopírovat</button>
+  </div>
+
+  <p>Takhle přesně vypadalo moje zadání (návyky jsem si vymyslel):</p>
+  <div class="copy">
+    <span class="label">Moje zadání</span>
+    <pre id="p2">Udělej mi sledovač návyků na leden 2027, ať se pohodlně používá na mobilu. Moje návyky: 15 minut pohybu, 10 stran knihy, 2 litry vody, bez mobilu v posteli. Pro každý den zaškrtávání, u každého návyku série dní v řadě a procento splnění za celý měsíc. Zaškrtnutí ukládej v prohlížeči (localStorage), aby zůstala i po zavření. Přidej tlačítko, které vytiskne celý leden na jednu stránku A4.</pre>
+    <button type="button" data-copy="p2">Kopírovat</button>
+  </div>
+  <p class="note">Věta o prohlížeči je důležitá. Díky ní si sledovač pamatuje zaškrtnutí přímo v zařízení, kde ho používáš, a nepotřebuje k tomu ukládání dat v Claudovi.</p>
+
+  <h2>Co jsem dostal zpátky</h2>
+  <p>Na první pokus hotovou stránku „Návyky leden 2027“:</p>
+  <div class="answer">
+    <table>
+      <thead><tr><th>Část</th><th>Co v ní je</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Část">Nahoře</td><td data-label="Co v ní je">Den (například „středa 13. ledna“) se šipkami a čtyři velká tlačítka, jedno na každý návyk. Za každý splněný návyk se v záhlaví rozsvítí jedna jeřabina.</td></tr>
+        <tr><td data-label="Část">U každého návyku</td><td data-label="Co v ní je">Tři čísla: dny v řadě, procento za měsíc a nejdelší série. Pod nimi kalendář ledna, kde stačí klepnout na den.</td></tr>
+        <tr><td data-label="Část">Dole</td><td data-label="Co v ní je">Tlačítko „Vytisknout leden na A4“ a „Vymazat vše“.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Kontroloval jsem počítání: dvanáct dní z jednatřiceti ukázalo 39 %, třináct dní 42 %. Procento se počítá z celého ledna, takže 100 % znamená ani jeden vynechaný den.</p>
+
+  <h2>Postup</h2>
+  <ol class="steps">
+    <li>
+      <h3>Otevři nový chat na claude.ai</h3>
+      <p>Vlož zadání se svými návyky a pošli ho. Vedle chatu se otevře okno se sledovačem. Mně to trvalo asi dvě minuty.</p>
+    </li>
+    <li>
+      <h3>Vyzkoušej ho</h3>
+      <p>Klepni na pár dní a podívej se, jak rostou čísla. Zkušební zaškrtnutí pak smažeš tlačítkem <span class="ui">Vymazat vše</span>. Co chceš změnit (barvy, další návyk), napiš Claudovi do chatu.</p>
+    </li>
+    <li>
+      <h3>Otevři ho v telefonu</h3>
+      <p>V aplikaci Claude pro iPhone nebo Android najdeš výsledek v záložce <span class="ui">Artifacts</span>. Zaškrtávej pořád na stejném místě: zaškrtnutí zůstávají jen v tom zařízení a prohlížeči, kde je uděláš, a mezi telefonem a počítačem se nepřenášejí.</p>
+    </li>
+    <li>
+      <h3>Chceš papír? Vytiskni leden</h3>
+      <p>Tlačítko <span class="ui">Vytisknout leden na A4</span> uloží PDF s celým lednem na jedné stránce. Otevři ho a dej Tisk. Prázdná kolečka se dají odškrtávat i tužkou.</p>
+    </li>
+  </ol>
+  <p class="note">Když se okno se sledovačem neotevře, zapni v Claudovi <span class="ui">Settings</span> → <span class="ui">Capabilities</span> → <span class="ui">Cloud code execution and file creation</span>.</p>
+
+  <h2>Odkud to je</h2>
+  <ul class="sources">
+    <li>Vyzkoušel jsem 28. 12. 2026 v novém chatu na claude.ai, zadání výše, první výsledek. Zaškrtnutí zůstala i po obnovení stránky. Návyky jsou smyšlené.</li>
+    <li>Artefakty jdou podle nápovědy Anthropicu vytvořit na všech tarifech včetně Free; aplikace pro iOS a Android je ukazují v záložce Artifacts: <a href="https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them" rel="noopener">What are artifacts and how do I use them?</a> (staženo 28. 12. 2026).</li>
+    <!-- REEL: po zveřejnění doplnit <li><a href="https://www.instagram.com/reel/…/" rel="noopener">Podívej se na Reel</a></li> -->
+  </ul>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="indep">Honza AI je nezávislý projekt a není nijak spojený s firmami ani autory nástrojů, o kterých návody jsou.</p>
+    <p>Honza je kreslený avatar autora. Návody jsou zdarma, bez e-mailu a bez sledování.</p>
+    <p>Naposledy aktualizováno: 28. 12. 2026</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function (ok, fail) {
+      var t = document.createElement("textarea");
+      t.value = text; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0";
+      document.body.appendChild(t); t.select();
+      try { document.execCommand("copy") ? ok() : fail(); } catch (e) { fail(e); }
+      document.body.removeChild(t);
+    });
+  }
+  document.querySelectorAll("button[data-copy]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var el = document.getElementById(b.getAttribute("data-copy"));
+      var old = b.textContent;
+      copyText(el.textContent).then(function () { b.textContent = "Zkopírováno"; }, function () { b.textContent = "Označ a zkopíruj ručně"; });
+      setTimeout(function () { b.textContent = old; }, 1800);
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
