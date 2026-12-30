@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Celý rok 2027 na jedné obrazovce: osobní dashboard z jedné zprávy Claudovi · Honza AI</title>
+<meta name="description" content="Napíšeš Claudovi svoje cíle na rok 2027 a dostaneš vlastní dashboard: cíle s procenty, kroky na tento týden, tři priority na dnešek, návyky se sériemi dní, sklenici na úspory a AI kouče. Zadání ke zkopírování.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://honza-ai-cz.github.io/guides/2027/img/cover.jpg">
+<meta property="og:title" content="Celý rok 2027 na jedné obrazovce">
+<meta property="og:description" content="Jedna zpráva Claudovi, osobní dashboard na celý rok zpátky. Zadání ke zkopírování a postup.">
+<meta name="theme-color" content="#08776f">
+<link rel="icon" href="../assets/honza-avatar.jpg">
+<link rel="preload" href="../assets/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/guides.css?v=20261219b">
+</head>
+<body>
+<!-- 2026-12-30: ready for deploy (hub card + img/cover.jpg from projects/rok-2027/review/guide-cover.html); owner deploys before the Reel goes out 2027-01-03. -->
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/honza-avatar.jpg" alt="" width="36" height="36"><span>Honza <span class="it">AI</span></span></a>
+    <a class="top-link" href="../">Všechny návody</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <span class="eyebrow">Návod zdarma · asi 20 minut</span>
+  <h1>Celý rok 2027 na jedné obrazovce: osobní dashboard z jedné zprávy Claudovi</h1>
+  <p class="lede">Napíšeš Claudovi, co chceš v roce 2027 dokázat. Zhruba za deset minut máš vlastní stránku, kde vidíš všechny cíle s procenty, kroky na tento týden, tři priority na dnešek, návyky se sériemi dní, sklenici na úspory a kouče, který zná tvoje cíle a česky ti poradí, čím dnes začít.</p>
+
+  <h2>Zadání ke zkopírování</h2>
+  <p>Do hranatých závorek napiš svoje cíle a návyky. Tři až pět cílů je tak akorát.</p>
+  <div class="copy">
+    <span class="label">Zpráva pro Clauda</span>
+    <pre id="p1">Chci mít celý svůj rok 2027 na jedné obrazovce. Postav mi osobní dashboard v češtině.
+Moje cíle na 2027: [první cíl], [druhý cíl], [třetí cíl] a [čtvrtý cíl].
+Chci tam mít: každý cíl rozdělený na kroky na tenhle týden, 3 priority na dnešek k odškrtnutí, návyky se sériemi dní ([první návyk], [druhý návyk], [třetí návyk]), peníze (kolik mám našetřeno a měsíční rozpočet) a AI kouče, který zná moje cíle a česky mi poradí, co dnes udělat.
+Vzhled ať je prémiový, jako od špičkového designéra, žádná obyčejná tabulka: nahoře velká ilustrovaná hlavička (noční obloha, která přechází do východu slunce nad krajinou, slunce stoupá podle toho, kolik roku už uběhlo), velký pozdrav, dnešní datum a „Rok 2027: X % za námi“ s pásem 52 týdnů. Tmavý režim, skleněné karty s jemnou září v barvě každého cíle, u každého cíle velký barevný kruh s ikonou a procenty, mapa sérií návyků jako na GitHubu s plamínkem a počtem dní v řadě, sklenice na úspory, která se plní, s grafem vkladů a s tím, kolik mi ještě chybí, uspokojivá animace při odškrtnutí a kouč s vlastním avatarem. Na počítači všechno na jedné stránce, na mobilu spodní lišta Přehled, Dnes, Týden, Peníze, Kouč.
+Ať to funguje i na mobilu a pamatuje si to můj pokrok.</pre>
+    <button type="button" data-copy="p1">Kopírovat</button>
+  </div>
+
+  <p>Takhle přesně vypadalo moje zadání (cíle jsem si vymyslel):</p>
+  <div class="copy">
+    <span class="label">Moje zadání</span>
+    <pre id="p2">Chci mít celý svůj rok 2027 na jedné obrazovce. Postav mi osobní dashboard v češtině.
+Moje cíle na 2027: uběhnout půlmaraton (teď zvládnu 5 km), ušetřit 60 000 Kč, dostat angličtinu na úroveň B2 a přečíst 12 knih.
+Chci tam mít: každý cíl rozdělený na kroky na tenhle týden, 3 priority na dnešek k odškrtnutí, návyky se sériemi dní (běh, 15 minut angličtiny, 10 stran knihy), peníze (kolik mám našetřeno a měsíční rozpočet) a AI kouče, který zná moje cíle a česky mi poradí, co dnes udělat.
+Vzhled ať je prémiový, jako od špičkového designéra, žádná obyčejná tabulka: nahoře velká ilustrovaná hlavička (noční obloha, která přechází do východu slunce nad krajinou, slunce stoupá podle toho, kolik roku už uběhlo), velký pozdrav, dnešní datum a „Rok 2027: X % za námi“ s pásem 52 týdnů. Tmavý režim, skleněné karty s jemnou září v barvě každého cíle, u každého cíle velký barevný kruh s ikonou a procenty, mapa sérií návyků jako na GitHubu s plamínkem a počtem dní v řadě, sklenice na úspory, která se plní, s grafem vkladů a s tím, kolik mi ještě chybí, uspokojivá animace při odškrtnutí a kouč s vlastním avatarem. Na počítači všechno na jedné stránce, na mobilu spodní lišta Přehled, Dnes, Týden, Peníze, Kouč.
+Ať to funguje i na mobilu a pamatuje si to můj pokrok.</pre>
+    <button type="button" data-copy="p2">Kopírovat</button>
+  </div>
+
+  <p>Když je hotovo, můžeš poslat ještě druhou zprávu. Rozzáří barvy, zvětší plamínek a sklenici naplní zlatem:</p>
+  <div class="copy">
+    <span class="label">Druhá zpráva: doladění vzhledu</span>
+    <pre id="p3">Vypadá to skvěle. Ještě to dotáhni, ať to na mobilu svítí jako hotová aplikace: zářivější barvy (neonová záře kolem kruhů a plamínků, barevné přechody místo šedé), světlejší skleněné karty, větší a výraznější čísla, u návyků velký plamínek, který roste se sérií, u peněz sklenice se zlatou tekutinou a mincemi, větší avatar kouče. Ať nic nepřetéká z karet. Funkce a data nech, jak jsou.</pre>
+    <button type="button" data-copy="p3">Kopírovat</button>
+  </div>
+
+  <h2>Co jsem dostal zpátky</h2>
+  <p>Stránku „Můj rok 2027“. První zpráva trvala asi 11 minut, doladění vzhledu asi 8.</p>
+  <div class="answer">
+    <table>
+      <thead><tr><th>Část</th><th>Co v ní je</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Část">Hlavička</td><td data-label="Co v ní je">Kreslená krajina s noční oblohou a sluncem nad obzorem, velké „Dobré ráno“, dnešní datum a „Rok 2027: X % za námi“ s pásem 52 týdnů.</td></tr>
+        <tr><td data-label="Část">Cíle</td><td data-label="Co v ní je">Čtyři zářící kruhy s ikonou a procenty (půlmaraton, úspory, angličtina, knihy) a tlačítko na zápis. Bílá čárka na kruhu ukazuje, kolik roku už uběhlo.</td></tr>
+        <tr><td data-label="Část">Tento týden</td><td data-label="Co v ní je">Každý cíl rozsekaný na kroky na tenhle týden. U půlmaratonu třeba „Lehký běh 3 km, tempem na povídání“. Kroky přepíšeš tužkou.</td></tr>
+        <tr><td data-label="Část">Dnes tři věci</td><td data-label="Co v ní je">Tři priority k odškrtnutí, každá v barvě svého cíle. Při odškrtnutí krátce vybuchne ohňostroj.</td></tr>
+        <tr><td data-label="Část">Návyky a série</td><td data-label="Co v ní je">Běh, 15 minut angličtiny a 10 stran knihy. Plamínek se rozhoří a roste s každým dnem v řadě, pod ním je mapa celého roku jako na GitHubu. U běhu den volna sérii nepřeruší.</td></tr>
+        <tr><td data-label="Část">Peníze</td><td data-label="Co v ní je">Sklenice se zlatou tekutinou a mincemi, kolik chybí do cíle a kolik to dělá měsíčně, graf vkladů a měsíční rozpočet.</td></tr>
+        <tr><td data-label="Část">Kouč</td><td data-label="Co v ní je">Kreslený lišák „Kouč Jitro“, který vidí tvoje cíle i dnešní stav. Tlačítka „Co mám dnes udělat?“, „Mám jen 20 minut“, „Jak jsem na tom s penězi?“, „Naplánuj mi týden“ a vlastní otázka.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Kontroloval jsem počítání: když jsem zapsal 8 000 Kč, kruh u úspor ukázal 13 % a pod sklenicí stálo „Chybí 52 000 Kč. Do konce roku to vychází na 4 340 Kč měsíčně.“ Odškrtnutý běh rozsvítil plamínek na jedničku.</p>
+  <p>Na otázku „Co mám dnes udělat?“ kouč odpověděl česky za pár vteřin. Věděl, že test z angličtiny už mám odškrtnutý a že mám našetřeno 8 000 Kč:</p>
+  <div class="answer">
+    <p>Nejdůležitější dnes: zapsat měsíční příjem a rozpočet. Zabere to asi 15 minut. Bez toho nejde nastavit ani spořicí příkaz 5 000 Kč, a ten je základ pro tvých 60 000 Kč.</p>
+    <p>Pak, pokud zbude chvíle: vyber první knihu a přečti 10 stran (15 min). Angličtina: test máš hotový, jen mi řekni výsledek, ať ho zapíšeme.</p>
+  </div>
+
+  <h2>Postup</h2>
+  <ol class="steps">
+    <li>
+      <h3>Otevři nový chat na claude.ai</h3>
+      <p>Vlož zadání se svými cíli a pošli ho. Vedle chatu se otevře okno s dashboardem.</p>
+    </li>
+    <li>
+      <h3>Když chceš, pošli druhou zprávu</h3>
+      <p>Rozzáří barvy, plamínek a sklenici. Funkce i zapsaná data zůstanou.</p>
+    </li>
+    <li>
+      <h3>Zapiš, kde právě jsi</h3>
+      <p>Kolik máš našetřeno, kolik knih máš za sebou, jak daleko uběhneš. Kruhy se hned přepočítají.</p>
+    </li>
+    <li>
+      <h3>Zeptej se kouče</h3>
+      <p>Klepni na <span class="ui">Co mám dnes udělat?</span> nebo napiš vlastní otázku. Kouč vidí, co máš splněné a kolik máš našetřeno.</p>
+    </li>
+    <li>
+      <h3>Otevři ho v telefonu</h3>
+      <p>V aplikaci Claude pro iPhone nebo Android najdeš dashboard v záložce <span class="ui">Artifacts</span>.</p>
+    </li>
+  </ol>
+
+  <h2>Zdarma, nebo placený tarif?</h2>
+  <p>Postavit si dashboard můžeš i na tarifu Free. Na placeném tarifu (Pro stojí 20 dolarů měsíčně) k tomu dostaneš dvě věci navíc:</p>
+  <ul>
+    <li>stránka si pamatuje každé zapsání a odškrtnutí i po zavření,</li>
+    <li>můžeš do ní napojit svoje aplikace, třeba Google Kalendář.</li>
+  </ul>
+  <p class="note">Když se okno s dashboardem neotevře, zapni v Claudovi <span class="ui">Settings</span> → <span class="ui">Capabilities</span> → <span class="ui">Cloud code execution and file creation</span>.</p>
+
+  <h2>Odkud to je</h2>
+  <ul class="sources">
+    <li>Vyzkoušel jsem 30. 12. 2026 v novém chatu na claude.ai na placeném tarifu, moje zadání a druhá zpráva výše. Zapsané hodnoty, odškrtnutí i rozhovor s koučem zůstaly i po obnovení stránky. Cíle a částky jsou smyšlené.</li>
+    <li>Artefakty jdou podle nápovědy Anthropicu vytvořit na všech tarifech včetně Free; ukládání dat mezi návštěvami a napojení aplikací (například Google Kalendáře) má Pro a vyšší: <a href="https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them" rel="noopener">What are artifacts and how do I use them?</a> (staženo 30. 12. 2026).</li>
+    <li>Ceny tarifů: <a href="https://claude.com/pricing" rel="noopener">claude.com/pricing</a> (staženo 30. 12. 2026).</li>
+    <!-- REEL: po zveřejnění doplnit <li><a href="https://www.instagram.com/reel/…/" rel="noopener">Podívej se na Reel</a></li> -->
+  </ul>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="indep">Honza AI je nezávislý projekt a není nijak spojený s firmami ani autory nástrojů, o kterých návody jsou.</p>
+    <p>Honza je kreslený avatar autora. Návody jsou zdarma, bez e-mailu a bez sledování.</p>
+    <p>Naposledy aktualizováno: 30. 12. 2026</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function (ok, fail) {
+      var t = document.createElement("textarea");
+      t.value = text; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0";
+      document.body.appendChild(t); t.select();
+      try { document.execCommand("copy") ? ok() : fail(); } catch (e) { fail(e); }
+      document.body.removeChild(t);
+    });
+  }
+  document.querySelectorAll("button[data-copy]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var el = document.getElementById(b.getAttribute("data-copy"));
+      var old = b.textContent;
+      copyText(el.textContent).then(function () { b.textContent = "Zkopírováno"; }, function () { b.textContent = "Označ a zkopíruj ručně"; });
+      setTimeout(function () { b.textContent = old; }, 1800);
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
