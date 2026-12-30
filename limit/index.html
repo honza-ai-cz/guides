@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ať ti limit v Claudovi vydrží déle · Honza AI</title>
+<meta name="description" content="Jak ušetřit limit v běžném chatu i v Claude Code: Effort, model, nový chat, projekty, /compact, /clear a pravidlo, podle kterého si Claude vybírá model pomocníkům sám.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://honza-ai-cz.github.io/guides/limit/img/cover.jpg">
+<meta property="og:title" content="Ať ti limit v Claudovi vydrží déle">
+<meta property="og:description" content="Co ti ubírá limit v chatu i v Claude Code a co s tím. Příkazy ke zkopírování.">
+<meta name="theme-color" content="#08776f">
+<link rel="icon" href="../assets/honza-avatar.jpg">
+<link rel="preload" href="../assets/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/guides.css?v=20261219b">
+</head>
+<body>
+<!-- 2026-12-30: DRAFT for owner review (Reel 13 claude-limit, keyword LIMIT, slot 2027-01-03 18:00); owner deploys before the Reel goes out. -->
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/honza-avatar.jpg" alt="" width="36" height="36"><span>Honza <span class="it">AI</span></span></a>
+    <a class="top-link" href="../">Všechny návody</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <span class="eyebrow">Návod zdarma · asi 10 minut</span>
+  <h1>Ať ti limit v Claudovi vydrží déle</h1>
+  <p class="lede">První část je pro běžný chat, druhá pro Claude Code. Limit mají společný, takže co ušetříš v jednom, zbude ti i pro druhý.</p>
+
+  <h2>V běžném chatu</h2>
+  <ol class="steps">
+    <li>
+      <h3>Podívej se, kolik ti zbývá</h3>
+      <p>Otevři <span class="ui">Settings</span> → <span class="ui">Usage</span>. Uvidíš, kolik jsi vyčerpal z pětihodinového i týdenního limitu a kdy se obnoví.</p>
+    </li>
+    <li>
+      <h3>Na běžné věci si dej Effort na Low</h3>
+      <p>Klikni na název modelu a otevři <span class="ui">Effort</span>. Vyšší stupeň znamená důkladnější odpověď, ale ubírá limit rychleji. U stupně Max je přímo v nabídce napsáno, že spotřebuje čtyřikrát tolik nebo ještě víc. Nech si ho na věci, u kterých to opravdu potřebuješ.</p>
+    </li>
+    <li>
+      <h3>Na jednodušší úkoly přepni na Sonnet</h3>
+      <p>Je ve stejné nabídce, o kousek výš. Na e-mail, překlad nebo výpisek stačí.</p>
+    </li>
+    <li>
+      <h3>Na nové téma si otevři nový chat</h3>
+      <p>Čím je konverzace delší, tím víc z limitu stojí každá další zpráva. Když potřebuješ pokračovat v něčem rozdělaném, nech si starý chat shrnout a shrnutí vlož do nového:</p>
+      <div class="copy">
+        <span class="label">Zpráva do starého chatu</span>
+        <pre id="p1">Shrň tenhle chat tak, abych mohl v novém chatu rovnou pokračovat. Napiš, na čem děláme, co už je rozhodnuté, co je hotové a co zbývá. Vynech slepé cesty. Nejvýš 300 slov.</pre>
+        <button type="button" data-copy="p1">Kopírovat</button>
+      </div>
+    </li>
+    <li>
+      <h3>Pošli víc věcí najednou</h3>
+      <p>Tři související otázky v jedné zprávě vyjdou líp než tři zprávy po sobě. Rovnou připiš, pro koho to je a jak to má vypadat, ať se Claude nemusí doptávat.</p>
+    </li>
+    <li>
+      <h3>Soubor, který používáš pořád, dej do projektu</h3>
+      <p>Obsah projektu si Claude drží v mezipaměti, takže opakované použití ubere míň. Po delší pauze ho první zpráva načte znovu celý. Otázky k jednomu dokumentu se proto vyplatí projít naráz.</p>
+    </li>
+    <li>
+      <h3>Vypni, co zrovna nepotřebuješ</h3>
+      <p>Připojené aplikace a hledání na webu berou z limitu hodně. Odpoj ty, které teď nepoužíváš, a když nepotřebuješ aktuální informace, napiš do zprávy „nehledej na webu“.</p>
+    </li>
+  </ol>
+
+  <h2>V Claude Code</h2>
+  <p>Příkazy piš na začátek zprávy.</p>
+  <div class="answer">
+    <table>
+      <thead><tr><th>Příkaz</th><th>Kdy ho použít</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Příkaz"><code class="inline">/usage</code></td><td data-label="Kdy ho použít">Jako první. Ukáže, co ti limit bere, a navrhne, co změnit.</td></tr>
+        <tr><td data-label="Příkaz"><code class="inline">/clear</code></td><td data-label="Kdy ho použít">Když začínáš něco jiného. Dostaneš čistý chat a ke starému se vrátíš přes <code class="inline">/resume</code>.</td></tr>
+        <tr><td data-label="Příkaz"><code class="inline">/compact</code></td><td data-label="Kdy ho použít">Když pokračuješ v dlouhé práci. Chat se nahradí shrnutím.</td></tr>
+        <tr><td data-label="Příkaz"><code class="inline">/context</code></td><td data-label="Kdy ho použít">Když chceš vědět, co v chatu zabírá nejvíc místa.</td></tr>
+        <tr><td data-label="Příkaz"><code class="inline">/rewind</code></td><td data-label="Kdy ho použít">Když se Claude vydá špatným směrem. Vrátíš se před tu zprávu a napíšeš ji jinak, místo abys ho opravoval dalšími zprávami.</td></tr>
+        <tr><td data-label="Příkaz"><code class="inline">/btw</code></td><td data-label="Kdy ho použít">Na rychlou otázku bokem. Do konverzace se neuloží.</td></tr>
+        <tr><td data-label="Příkaz"><code class="inline">/model</code></td><td data-label="Kdy ho použít">Na začátku práce. Když model přepneš uprostřed dlouhého chatu, celý se načte znovu.</td></tr>
+        <tr><td data-label="Příkaz"><code class="inline">/effort low</code></td><td data-label="Kdy ho použít">Na jednoduché úpravy. Zpátky ho zvedneš třeba přes <code class="inline">/effort high</code>.</td></tr>
+        <tr><td data-label="Příkaz"><code class="inline">/mcp</code></td><td data-label="Kdy ho použít">Když máš připojené nástroje, které nepoužíváš. Tady je vypneš.</td></tr>
+        <tr><td data-label="Příkaz"><code class="inline">/statusline</code></td><td data-label="Kdy ho použít">Jednou. Nastavíš si řádek, ve kterém pořád vidíš model a zaplnění chatu.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Jak na /compact</h3>
+  <p>Připiš, co má ve shrnutí zůstat:</p>
+  <div class="copy">
+    <span class="label">Příkaz pro Claude Code</span>
+    <pre id="p2">/compact Nech rozhodnutí, seznam změněných souborů a co zbývá udělat.</pre>
+    <button type="button" data-copy="p2">Kopírovat</button>
+  </div>
+  <p>Spusť ho mezi dvěma úkoly nebo před delší pauzou. S předplatným si Claude Code drží hlavní chat v mezipaměti hodinu od poslední zprávy a do té doby vyjde zkrácení levněji. Často se píše o pěti minutách, ty ale platí hlavně pro API a pro pomocníky.</p>
+
+  <h3>Čtyři návyky</h3>
+  <ul class="habits">
+    <li>Ukaž Claudovi přesný soubor přes <code class="inline">@nazev-souboru</code>, ať nemusí prohledávat celý projekt.</li>
+    <li>Větší věc začni v plánovacím režimu. Opravit plán je levnější než předělávat hotovou práci.</li>
+    <li>Když vidíš, že jde špatným směrem, zastav ho klávesou <kbd>Esc</kbd> hned.</li>
+    <li>Soubor <code class="inline">CLAUDE.md</code> drž do 200 řádků, protože se načítá do každého chatu. Dlouhé postupy dej do skillů, ty se načtou, až když jsou potřeba.</li>
+  </ul>
+
+  <h2>Pro pokročilé: ať Claude vybírá model i effort sám</h2>
+  <p>Claude Code umí předat část práce pomocníkovi, kterému se říká subagent. Hlavní chat zůstane na modelu, který sis nastavil, ale pomocník může jet na levnějším. Přidej tohle do souboru <code class="inline">CLAUDE.md</code> ve svém projektu:</p>
+  <div class="copy">
+    <span class="label">Do souboru CLAUDE.md</span>
+    <pre id="p3"># Šetření limitu
+
+Kdykoli spouštíš pomocníka (nástroj Agent), vždy vyplň parametry model a effort podle úkolu:
+- hledání, čtení souborů a výpisky: model haiku, effort low
+- běžné úpravy podle jasného zadání: model sonnet, effort medium
+- složité rozhodování a chyby, které se nedaří najít: model opus, effort high</pre>
+    <button type="button" data-copy="p3">Kopírovat</button>
+  </div>
+  <p>Vyzkoušel jsem to na výpisu úkolů z poznámek. Chat běžel na Sonnetu a Claude pomocníkovi sám nastavil Haiku a effort low. Znění nech přesně takhle. Když jsem pravidlo napsal mírněji, jel pomocník na stejném modelu jako chat.</p>
+
+  <h3>Pomocník s pevně daným modelem</h3>
+  <p>Když chceš mít jistotu, vytvoř soubor <code class="inline">.claude/agents/ctenar.md</code>:</p>
+  <div class="copy">
+    <span class="label">Soubor .claude/agents/ctenar.md</span>
+    <pre id="p4">---
+name: ctenar
+description: Čte a prohledává soubory a dělá z nich výpisky. Použij ho vždy, když je potřeba projít víc souborů.
+tools: Read, Grep, Glob
+model: haiku
+effort: low
+---
+
+Projdi zadané soubory a vrať jen stručný výpis toho, na co se zadání ptá, s názvem souboru.</pre>
+    <button type="button" data-copy="p4">Kopírovat</button>
+  </div>
+  <p>Pak stačí napsat třeba „projdi poznámky pomocí pomocníka“. V mém pokusu si Claude čtenáře vybral sám a ten běžel na Haiku.</p>
+  <div class="tip"><p>Pomocníka si nech na větší čtení a hledání. I on bere ze stejného limitu a na začátku si musí všechno načíst, takže drobnost je rychlejší nechat v hlavním chatu.</p></div>
+
+  <h2>Odkud to je</h2>
+  <ul class="sources">
+    <li>Pravidlo i pomocníka jsem vyzkoušel 30. 12. 2026 v Claude Code, každé jednou na malém úkolu. Kolik limitu to ušetří, jsem neměřil.</li>
+    <li>Běžný chat: <a href="https://support.claude.com/en/articles/9797557-usage-limit-best-practices" rel="noopener">Usage limit best practices</a> a <a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work" rel="noopener">How do usage and length limits work?</a></li>
+    <li>Claude Code: <a href="https://code.claude.com/docs/en/costs" rel="noopener">Manage costs effectively</a>, <a href="https://code.claude.com/docs/en/prompt-caching" rel="noopener">How Claude Code uses prompt caching</a>, <a href="https://code.claude.com/docs/en/commands" rel="noopener">Commands</a> a <a href="https://code.claude.com/docs/en/sub-agents" rel="noopener">Subagents</a> (vše staženo 30. 12. 2026).</li>
+    <li>Při výběru tipů mi pomohly seznamy, které sepsali <a href="https://murmurcast.com/summaries/nate-herk-ai-automation/hitting-claude-code-limits-here-are-18-easy-fixes" rel="noopener">Nate Herk</a> a <a href="https://ryandoser.com/claude-code-usage-tips/" rel="noopener">Ryan Doser</a>.</li>
+    <!-- REEL: po zveřejnění doplnit <li><a href="https://www.instagram.com/reel/…/" rel="noopener">Podívej se na Reel</a></li> -->
+  </ul>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="indep">Honza AI je nezávislý projekt a není nijak spojený s firmami ani autory nástrojů, o kterých návody jsou.</p>
+    <p>Honza je kreslený avatar autora. Návody jsou zdarma, bez e-mailu a bez sledování.</p>
+    <p>Naposledy aktualizováno: 30. 12. 2026</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function (ok, fail) {
+      var t = document.createElement("textarea");
+      t.value = text; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0";
+      document.body.appendChild(t); t.select();
+      try { document.execCommand("copy") ? ok() : fail(); } catch (e) { fail(e); }
+      document.body.removeChild(t);
+    });
+  }
+  document.querySelectorAll("button[data-copy]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var el = document.getElementById(b.getAttribute("data-copy"));
+      var old = b.textContent;
+      copyText(el.textContent).then(function () { b.textContent = "Zkopírováno"; }, function () { b.textContent = "Označ a zkopíruj ručně"; });
+      setTimeout(function () { b.textContent = old; }, 1800);
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
