@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Claude si postaví skilly na tvoji práci · Honza AI</title>
+<meta name="description" content="Prompt pro Claude Code, podle kterého si Claude postaví vlastní skilly na práci, kterou děláš každý týden, a po každé opravě je sám upraví.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://honza-ai-cz.github.io/guides/skilly/img/cover.jpg">
+<meta property="og:title" content="Claude si postaví skilly na tvoji práci">
+<meta property="og:description" content="Prompt ke zkopírování a postup krok za krokem.">
+<meta name="theme-color" content="#08776f">
+<link rel="icon" href="../assets/honza-avatar.jpg">
+<link rel="preload" href="../assets/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/guides.css?v=20261219b">
+</head>
+<body>
+<!-- 2026-12-31: DRAFT for owner review (Reel 16 vlastni-skilly, keyword SKILLY, slot 2027-01-02 09:30); owner deploys before the Reel goes out. -->
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/honza-avatar.jpg" alt="" width="36" height="36"><span>Honza <span class="it">AI</span></span></a>
+    <a class="top-link" href="../">Všechny návody</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <span class="eyebrow">Návod zdarma · asi 20 minut</span>
+  <h1>Claude si postaví skilly na tvoji práci</h1>
+  <p class="lede">Skill je návod, podle kterého Claude dělá jednu věc pokaždé tak, jak ji chceš ty. Tenhle prompt mu řekne, ať si takové návody napíše sám podle tvojí hotové práce, a když ho opravíš, ať je sám přepíše.</p>
+
+  <h2>Co budeš potřebovat</h2>
+  <ul class="habits">
+    <li>Placeného Clauda (Pro nebo vyšší). Claude Code v tarifu Free není.</li>
+    <li>Aplikaci Claude do počítače ze stránky <a href="https://claude.com/download" rel="noopener">claude.com/download</a>. Claude Code je přímo v ní.</li>
+    <li>Pár ukázek práce, kterou už máš hotovou. Podle nich Claude pozná tvůj styl.</li>
+  </ul>
+
+  <h2>Postup</h2>
+  <ol class="steps">
+    <li>
+      <h3>Připrav složku s ukázkami</h3>
+      <p>Založ novou složku a nakopíruj do ní dvě až tři hotové ukázky od každé věci, kterou děláš každý týden. Třeba odeslané e-maily, nabídky, přehledy nebo příspěvky. Dej tam kopie, ne originály, a jména a kontakty zákazníků předtím smaž.</p>
+    </li>
+    <li>
+      <h3>Otevři ji v Claude Code</h3>
+      <p>V aplikaci Claude klikni nahoře na <span class="ui">Code</span>. Pod políčkem na zprávu vyber počítač ve skupině <span class="ui">Local</span>, vedle něj klikni na výběr složky, dej <span class="ui">Open folder…</span> a najdi svoji složku.</p>
+    </li>
+    <li>
+      <h3>Vlož prompt</h3>
+      <div class="copy">
+        <span class="label">Prompt pro Claude Code</span>
+        <pre id="p1">Postav mi vlastní skilly na práci, kterou dělám každý týden pořád dokola.
+
+1. Nejdřív si projdi soubory v této složce, ať víš, co dělám a jak vypadá moje hotová práce.
+2. Pak se mě zeptej, které úkoly opakuju každý týden a kolik času mi zaberou. Počkej na odpověď.
+3. Vyber až pět úkolů, které mi ušetří nejvíc času, a ke každému napiš proč.
+4. Na každý udělej skill ve složce .claude/skills v tomto projektu (nikam jinam). Dej do něj: kdy se má použít, postup, moje pravidla běžnou řečí, dva dobré příklady podle mých souborů, jeden špatný příklad a seznam změn s datem.
+5. Každý skill vyzkoušej na skutečném zadání z mých souborů. Výsledek mi ukaž vedle mojí ruční verze. Když nesedí, skill oprav a zkus to znovu.
+6. Do souboru CLAUDE.md v tomto projektu zapiš pravidlo: kdykoli tě opravím, najdi skill, který chybu způsobil, uprav ho, připiš do něj datum a napiš mi, co se změnilo.
+
+Čísla ani fakta si nevymýšlej. Co v souborech není, na to se zeptej.</pre>
+        <button type="button" data-copy="p1">Kopírovat</button>
+      </div>
+    </li>
+    <li>
+      <h3>Odpověz na otázky</h3>
+      <p>Claude si projde soubory a zeptá se, co opakuješ a jak dlouho ti to trvá. Piš normálně, třeba takhle:</p>
+      <div class="copy">
+        <span class="label">Ukázka odpovědi</span>
+        <pre id="p2">Každý týden dělám tohle:
+- přehled tržeb, asi 40 minut
+- odpovědi zákazníkům, asi 10 týdně po 5 minutách
+- cenové nabídky, 2 týdně po 30 minutách
+Závěr do přehledu ti pokaždé řeknu já, zeptej se na něj. S výběrem souhlasím, skilly rovnou postav a vyzkoušej.</pre>
+        <button type="button" data-copy="p2">Kopírovat</button>
+      </div>
+    </li>
+    <li>
+      <h3>Povol mu skilly uložit</h3>
+      <p>Claude je zapisuje do složky <code class="inline">.claude/skills</code>. Podle toho, jaký režim máš nastavený, se před zápisem může zeptat. Podívej se, co ukládá, a potvrď to.</p>
+    </li>
+    <li>
+      <h3>Otevři nový chat a napiš jednu větu</h3>
+      <p>Zůstaň ve stejné složce. Stačí třeba „Odepiš Evě“ nebo „Udělej mi přehled za tenhle týden“. Claude podle zadání pozná, který skill má použít. Seznam svých skillů uvidíš, když napíšeš <code class="inline">/</code>.</p>
+    </li>
+    <li>
+      <h3>Když chceš něco jinak, řekni to</h3>
+      <p>Napiš, co má být jinak a že to platí pokaždé. Claude upraví skill, připíše do něj datum a napíše ti, co změnil.</p>
+      <div class="copy">
+        <span class="label">Ukázka opravy</span>
+        <pre id="p3">Tři ceny najednou lidi matou. Doporuč vždycky jen jednu velikost, tu střední.</pre>
+        <button type="button" data-copy="p3">Kopírovat</button>
+      </div>
+    </li>
+  </ol>
+
+  <h2>Jak to dopadlo u mě</h2>
+  <p>Prompt jsem vyzkoušel na vymyšleném květinářství. Zákaznice Eva se ptala na kytici pro maminku a Claude jí v prvním návrhu vypsal tři velikosti i s cenami. Napsal jsem mu opravu, kterou vidíš nahoře. V novém chatu pak odepisoval Tomášovi a doporučil mu jen střední kytici.</p>
+  <div class="answer">
+    <table>
+      <thead><tr><th>Kdy</th><th>Co ve skillu stálo o kyticích</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Kdy">Před opravou</td><td data-label="Co ve skillu stálo">Kytice: malá 390 Kč, střední 690 Kč, velká 1 190 Kč.</td></tr>
+        <tr><td data-label="Kdy">Po opravě přibylo</td><td data-label="Co ve skillu stálo">Když zákazník nenapíše velikost, doporuč jen střední za 690 Kč. Tři ceny najednou lidi matou, takže je nevypisuj všechny.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="tip"><p>Oprava se zapíše rovnou. Když má platit jen jednou, napiš to do zprávy: „Jen tentokrát, do skillu to nepiš.“</p></div>
+
+  <h2>Máš Clauda zdarma?</h2>
+  <p>Skilly fungují i v tarifu Free, jen v běžném chatu. Zapni <span class="ui">Settings</span> → <span class="ui">Capabilities</span> → <span class="ui">Code execution and file creation</span> a popros Clauda, ať ti s jedním skillem pomůže. Tohle mám z oficiálního návodu, sám jsem zkoušel jen Claude Code. Postup je na stránce <a href="https://claude.com/docs/skills/how-to" rel="noopener">Create custom skills</a> (anglicky).</p>
+
+  <h2>Odkud to je</h2>
+  <ul class="sources">
+    <li>Prompt jsem vyzkoušel 30. a 31. 12. 2026 v Claude Code v terminálu. Oprava se do správného skillu zapsala v šesti pokusech ze šesti. Kolik času skilly ušetří, jsem neměřil.</li>
+    <li>Postup v aplikaci: <a href="https://code.claude.com/docs/en/desktop-quickstart" rel="noopener">Get started with the desktop app</a>. Skilly: <a href="https://code.claude.com/docs/en/skills" rel="noopener">Skills v Claude Code</a> a <a href="https://support.claude.com/en/articles/12512180-using-skills-in-claude" rel="noopener">Using skills in Claude</a> (čteno 31. 12. 2026).</li>
+    <!-- REEL: po zveřejnění doplnit <li><a href="https://www.instagram.com/reel/…/" rel="noopener">Podívej se na Reel</a></li> -->
+  </ul>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="indep">Honza AI je nezávislý projekt a není nijak spojený s firmami ani autory nástrojů, o kterých návody jsou.</p>
+    <p>Honza je kreslený avatar autora. Návody jsou zdarma, bez e-mailu a bez sledování.</p>
+    <p>Naposledy aktualizováno: 31. 12. 2026</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function (ok, fail) {
+      var t = document.createElement("textarea");
+      t.value = text; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0";
+      document.body.appendChild(t); t.select();
+      try { document.execCommand("copy") ? ok() : fail(); } catch (e) { fail(e); }
+      document.body.removeChild(t);
+    });
+  }
+  document.querySelectorAll("button[data-copy]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var el = document.getElementById(b.getAttribute("data-copy"));
+      var old = b.textContent;
+      copyText(el.textContent).then(function () { b.textContent = "Zkopírováno"; }, function () { b.textContent = "Označ a zkopíruj ručně"; });
+      setTimeout(function () { b.textContent = old; }, 1800);
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
